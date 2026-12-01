@@ -14,7 +14,6 @@ Artificial Intelligence Engineering student at **Bahçeşehir University**. This
 
 | Lab | Topic | What I built | Code |
 |---|---|---|---|
-| 1 | Git & C++ Review | Set up Git, reviewed basic C++, and pushed my first commits to GitHub | [view](https://github.com/massahiarya/massahiarya.github.io/tree/main/labs/lab01-git-introduction) |
 | 3 | Complexity Analysis | Timed and compared O(n), O(n²), and O(log n) functions | [view](https://github.com/massahiarya/massahiarya.github.io/tree/main/labs/lab03-complexity-analysis) |
 | 4 | Array List | Dynamic array list with insert, remove, and search | [view](https://github.com/massahiarya/massahiarya.github.io/tree/main/labs/lab04-array-list) |
 | 5 | Linked List | Singly linked list with node insertion, deletion, and deep copy | [view](https://github.com/massahiarya/massahiarya.github.io/tree/main/labs/lab05-linked-list) |
